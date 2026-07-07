@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="ConstructionManagement.Application/ConstructionManagement.Application.csproj" />
+  <Project Path="ConstructionManagement.Domain/ConstructionManagement.Domain.csproj" />
+  <Project Path="ConstructionManagement.Infrastructure/ConstructionManagement.Infrastructure.csproj" />
+  <Project Path="construction_app_api/construction_app_api.csproj" />
+</Solution>

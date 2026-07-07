@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "m8wY6bPmcXg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\BAPS\\source\\repos\\construction_app_api\\ConstructionManagement.Domain\\ConstructionManagement.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\BAPS\\.nuget\\packages\\system.componentmodel.annotations\\5.0.0\\system.componentmodel.annotations.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

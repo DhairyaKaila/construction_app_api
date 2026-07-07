@@ -1,0 +1,468 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>construction_app_api</name>
+    </assembly>
+    <members>
+        <member name="T:construction_app_api.Controllers.AttachmentController">
+            <summary>
+            Attachment controller
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.AttachmentController.GetAll">
+            <summary>
+            Get all attachments
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.AttachmentController.GetById(System.Int32)">
+            <summary>
+            Get attachment by ID
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.AttachmentController.GetByEntity(ConstructionManagement.Domain.Entities.EntityType,System.Int32)">
+            <summary>
+            Get attachments by entity
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.AttachmentController.Upload(Microsoft.AspNetCore.Http.IFormFile,ConstructionManagement.Domain.Entities.EntityType,System.Int32)">
+            <summary>
+            Upload file
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.AttachmentController.Delete(System.Int32)">
+            <summary>
+            Delete attachment
+            </summary>
+        </member>
+        <member name="T:construction_app_api.Controllers.AuthController">
+            <summary>
+            Authentication controller
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.AuthController.Login(ConstructionManagement.Application.DTOs.LoginDto)">
+            <summary>
+            Login endpoint
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.AuthController.Register(ConstructionManagement.Application.DTOs.CreateUserDto)">
+            <summary>
+            Register endpoint
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.AuthController.ChangePassword(ConstructionManagement.Application.DTOs.ChangePasswordDto)">
+            <summary>
+            Change password endpoint
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.AuthController.ResetPassword(ConstructionManagement.Application.DTOs.ResetPasswordDto)">
+            <summary>
+            Reset password endpoint
+            </summary>
+        </member>
+        <member name="T:construction_app_api.Controllers.ConstructionSiteController">
+            <summary>
+            Construction site controller
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.ConstructionSiteController.GetAll">
+            <summary>
+            Get all construction sites
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.ConstructionSiteController.GetById(System.Int32)">
+            <summary>
+            Get construction site by ID
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.ConstructionSiteController.Create(ConstructionManagement.Application.DTOs.CreateConstructionSiteDto)">
+            <summary>
+            Create new construction site
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.ConstructionSiteController.Update(System.Int32,ConstructionManagement.Application.DTOs.UpdateConstructionSiteDto)">
+            <summary>
+            Update construction site
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.ConstructionSiteController.Delete(System.Int32)">
+            <summary>
+            Delete construction site
+            </summary>
+        </member>
+        <member name="T:construction_app_api.Controllers.MaterialConsumptionController">
+            <summary>
+            Material consumption controller
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialConsumptionController.GetAll">
+            <summary>
+            Get all material consumptions
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialConsumptionController.GetById(System.Int32)">
+            <summary>
+            Get material consumption by ID
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialConsumptionController.Create(ConstructionManagement.Application.DTOs.CreateMaterialConsumptionDto)">
+            <summary>
+            Create new material consumption
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialConsumptionController.Update(System.Int32,ConstructionManagement.Application.DTOs.UpdateMaterialConsumptionDto)">
+            <summary>
+            Update material consumption
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialConsumptionController.Delete(System.Int32)">
+            <summary>
+            Delete material consumption
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialConsumptionController.Approve(System.Int32,ConstructionManagement.Application.DTOs.ApproveMaterialConsumptionDto)">
+            <summary>
+            Approve material consumption
+            </summary>
+        </member>
+        <member name="T:construction_app_api.Controllers.MaterialController">
+            <summary>
+            Material controller
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialController.GetAll">
+            <summary>
+            Get all materials
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialController.GetById(System.Int32)">
+            <summary>
+            Get material by ID
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialController.Create(ConstructionManagement.Application.DTOs.CreateMaterialDto)">
+            <summary>
+            Create new material
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialController.Update(System.Int32,ConstructionManagement.Application.DTOs.UpdateMaterialDto)">
+            <summary>
+            Update material
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialController.Delete(System.Int32)">
+            <summary>
+            Delete material
+            </summary>
+        </member>
+        <member name="T:construction_app_api.Controllers.MaterialReceiptController">
+            <summary>
+            Material receipt controller
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialReceiptController.GetAll">
+            <summary>
+            Get all material receipts
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialReceiptController.GetById(System.Int32)">
+            <summary>
+            Get material receipt by ID
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialReceiptController.Create(ConstructionManagement.Application.DTOs.CreateMaterialReceiptDto)">
+            <summary>
+            Create new material receipt
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialReceiptController.Update(System.Int32,ConstructionManagement.Application.DTOs.UpdateMaterialReceiptDto)">
+            <summary>
+            Update material receipt
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialReceiptController.Delete(System.Int32)">
+            <summary>
+            Delete material receipt
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialReceiptController.Approve(System.Int32,ConstructionManagement.Application.DTOs.ApproveMaterialReceiptDto)">
+            <summary>
+            Approve material receipt
+            </summary>
+        </member>
+        <member name="T:construction_app_api.Controllers.MaterialTransferController">
+            <summary>
+            Material transfer controller
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialTransferController.GetAll">
+            <summary>
+            Get all material transfers
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialTransferController.GetById(System.Int32)">
+            <summary>
+            Get material transfer by ID
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialTransferController.Create(ConstructionManagement.Application.DTOs.CreateMaterialTransferDto)">
+            <summary>
+            Create new material transfer
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialTransferController.Update(System.Int32,ConstructionManagement.Application.DTOs.UpdateMaterialTransferDto)">
+            <summary>
+            Update material transfer
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialTransferController.Delete(System.Int32)">
+            <summary>
+            Delete material transfer
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.MaterialTransferController.Approve(System.Int32,ConstructionManagement.Application.DTOs.ApproveMaterialTransferDto)">
+            <summary>
+            Approve material transfer
+            </summary>
+        </member>
+        <member name="T:construction_app_api.Controllers.ReportController">
+            <summary>
+            Report controller
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.ReportController.GetCurrentStock">
+            <summary>
+            Get current stock report
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.ReportController.GetMaterialLedger(System.Nullable{System.Int32},System.Nullable{System.Int32},System.Nullable{System.DateTime},System.Nullable{System.DateTime})">
+            <summary>
+            Get material ledger
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.ReportController.GetVendorPayment(System.Nullable{System.Int32},System.Nullable{System.DateTime},System.Nullable{System.DateTime})">
+            <summary>
+            Get vendor payment report
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.ReportController.GetMaterialConsumption(System.Nullable{System.Int32},System.Nullable{System.Int32},System.Nullable{System.DateTime},System.Nullable{System.DateTime})">
+            <summary>
+            Get material consumption report
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.ReportController.GetSiteWiseStock">
+            <summary>
+            Get site wise stock report
+            </summary>
+        </member>
+        <member name="T:construction_app_api.Controllers.UnitController">
+            <summary>
+            Unit controller
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.UnitController.GetAll">
+            <summary>
+            Get all units
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.UnitController.GetById(System.Int32)">
+            <summary>
+            Get unit by ID
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.UnitController.Create(ConstructionManagement.Application.DTOs.CreateUnitDto)">
+            <summary>
+            Create new unit
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.UnitController.Update(System.Int32,ConstructionManagement.Application.DTOs.UpdateUnitDto)">
+            <summary>
+            Update unit
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.UnitController.Delete(System.Int32)">
+            <summary>
+            Delete unit
+            </summary>
+        </member>
+        <member name="T:construction_app_api.Controllers.UserController">
+            <summary>
+            User controller
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.UserController.GetAll">
+            <summary>
+            Get all users
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.UserController.GetById(System.Int32)">
+            <summary>
+            Get user by ID
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.UserController.Update(System.Int32,ConstructionManagement.Application.DTOs.UpdateUserDto)">
+            <summary>
+            Update user
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.UserController.Delete(System.Int32)">
+            <summary>
+            Delete user
+            </summary>
+        </member>
+        <member name="T:construction_app_api.Controllers.UserWiseConstructionSiteController">
+            <summary>
+            User wise construction site controller
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.UserWiseConstructionSiteController.GetAll">
+            <summary>
+            Get all user wise construction sites
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.UserWiseConstructionSiteController.GetById(System.Int32)">
+            <summary>
+            Get user wise construction site by ID
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.UserWiseConstructionSiteController.GetByUserId(System.Int32)">
+            <summary>
+            Get sites by user ID
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.UserWiseConstructionSiteController.GetBySiteId(System.Int32)">
+            <summary>
+            Get users by site ID
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.UserWiseConstructionSiteController.Create(ConstructionManagement.Application.DTOs.CreateUserWiseConstructionSiteDto)">
+            <summary>
+            Create user wise construction site
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.UserWiseConstructionSiteController.Update(System.Int32,ConstructionManagement.Application.DTOs.UpdateUserWiseConstructionSiteDto)">
+            <summary>
+            Update user wise construction site
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.UserWiseConstructionSiteController.Delete(System.Int32)">
+            <summary>
+            Delete user wise construction site
+            </summary>
+        </member>
+        <member name="T:construction_app_api.Controllers.VendorController">
+            <summary>
+            Vendor controller
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.VendorController.GetAll">
+            <summary>
+            Get all vendors
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.VendorController.GetById(System.Int32)">
+            <summary>
+            Get vendor by ID
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.VendorController.Create(ConstructionManagement.Application.DTOs.CreateVendorDto)">
+            <summary>
+            Create new vendor
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.VendorController.Update(System.Int32,ConstructionManagement.Application.DTOs.UpdateVendorDto)">
+            <summary>
+            Update vendor
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.VendorController.Delete(System.Int32)">
+            <summary>
+            Delete vendor
+            </summary>
+        </member>
+        <member name="T:construction_app_api.Controllers.VendorPaymentController">
+            <summary>
+            Vendor payment controller
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.VendorPaymentController.GetAll">
+            <summary>
+            Get all vendor payments
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.VendorPaymentController.GetById(System.Int32)">
+            <summary>
+            Get vendor payment by ID
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.VendorPaymentController.Create(ConstructionManagement.Application.DTOs.CreateVendorPaymentDto)">
+            <summary>
+            Create new vendor payment
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.VendorPaymentController.Update(System.Int32,ConstructionManagement.Application.DTOs.UpdateVendorPaymentDto)">
+            <summary>
+            Update vendor payment
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.VendorPaymentController.Delete(System.Int32)">
+            <summary>
+            Delete vendor payment
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.VendorPaymentController.Approve(System.Int32,ConstructionManagement.Application.DTOs.ApproveVendorPaymentDto)">
+            <summary>
+            Approve vendor payment
+            </summary>
+        </member>
+        <member name="T:construction_app_api.Controllers.WorkTypeController">
+            <summary>
+            Work type controller
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.WorkTypeController.GetAll">
+            <summary>
+            Get all work types
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.WorkTypeController.GetById(System.Int32)">
+            <summary>
+            Get work type by ID
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.WorkTypeController.Create(ConstructionManagement.Application.DTOs.CreateWorkTypeRequest)">
+            <summary>
+            Create new work type
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.WorkTypeController.Update(System.Int32,ConstructionManagement.Application.DTOs.UpdateWorkTypeDto)">
+            <summary>
+            Update work type
+            </summary>
+        </member>
+        <member name="M:construction_app_api.Controllers.WorkTypeController.Delete(System.Int32)">
+            <summary>
+            Delete work type
+            </summary>
+        </member>
+        <member name="T:construction_app_api.Middleware.GlobalExceptionHandler">
+            <summary>
+            Global exception handler middleware
+            </summary>
+        </member>
+        <member name="T:construction_app_api.Middleware.RequiredRolesAttribute">
+            <summary>
+            Attribute to specify required roles for endpoint authorization
+            </summary>
+        </member>
+        <member name="T:construction_app_api.Middleware.RoleAuthorizationMiddleware">
+            <summary>
+            Role-based authorization middleware
+            </summary>
+        </member>
+        <member name="T:Program">
+            <summary>
+            Auto-generated public partial Program class for top-level statement apps.
+            </summary>
+        </member>
+    </members>
+</doc>

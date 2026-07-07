@@ -1,0 +1,6 @@
+2026-07-01 23:01:16.293 +05:30 [INF] Starting the application
+2026-07-01 23:01:17.893 +05:30 [INF] Application started successfully
+2026-07-01 23:01:18.149 +05:30 [WRN] Overriding address(es) 'http://0.0.0.0:5250'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
+2026-07-01 23:36:16.226 +05:30 [INF] Starting the application
+2026-07-01 23:36:16.896 +05:30 [INF] Application started successfully
+2026-07-01 23:36:17.150 +05:30 [WRN] Overriding address(es) 'http://0.0.0.0:5250'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.

@@ -1,0 +1,17 @@
+C:\Users\BAPS\source\repos\construction_app_api\ConstructionManagement.Infrastructure\bin\Debug\net9.0\ConstructionManagement.Infrastructure.deps.json
+C:\Users\BAPS\source\repos\construction_app_api\ConstructionManagement.Infrastructure\bin\Debug\net9.0\ConstructionManagement.Infrastructure.runtimeconfig.json
+C:\Users\BAPS\source\repos\construction_app_api\ConstructionManagement.Infrastructure\bin\Debug\net9.0\ConstructionManagement.Infrastructure.dll
+C:\Users\BAPS\source\repos\construction_app_api\ConstructionManagement.Infrastructure\bin\Debug\net9.0\ConstructionManagement.Infrastructure.pdb
+C:\Users\BAPS\source\repos\construction_app_api\ConstructionManagement.Infrastructure\bin\Debug\net9.0\ConstructionManagement.Domain.dll
+C:\Users\BAPS\source\repos\construction_app_api\ConstructionManagement.Infrastructure\bin\Debug\net9.0\ConstructionManagement.Domain.pdb
+C:\Users\BAPS\source\repos\construction_app_api\ConstructionManagement.Infrastructure\obj\Debug\net9.0\ConstructionManagement.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\BAPS\source\repos\construction_app_api\ConstructionManagement.Infrastructure\obj\Debug\net9.0\ConstructionManagement.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BAPS\source\repos\construction_app_api\ConstructionManagement.Infrastructure\obj\Debug\net9.0\ConstructionManagement.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\BAPS\source\repos\construction_app_api\ConstructionManagement.Infrastructure\obj\Debug\net9.0\ConstructionManagement.Infrastructure.AssemblyInfo.cs
+C:\Users\BAPS\source\repos\construction_app_api\ConstructionManagement.Infrastructure\obj\Debug\net9.0\ConstructionManagement.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\BAPS\source\repos\construction_app_api\ConstructionManagement.Infrastructure\obj\Debug\net9.0\Construc.B5362F77.Up2Date
+C:\Users\BAPS\source\repos\construction_app_api\ConstructionManagement.Infrastructure\obj\Debug\net9.0\ConstructionManagement.Infrastructure.dll
+C:\Users\BAPS\source\repos\construction_app_api\ConstructionManagement.Infrastructure\obj\Debug\net9.0\refint\ConstructionManagement.Infrastructure.dll
+C:\Users\BAPS\source\repos\construction_app_api\ConstructionManagement.Infrastructure\obj\Debug\net9.0\ConstructionManagement.Infrastructure.pdb
+C:\Users\BAPS\source\repos\construction_app_api\ConstructionManagement.Infrastructure\obj\Debug\net9.0\ConstructionManagement.Infrastructure.genruntimeconfig.cache
+C:\Users\BAPS\source\repos\construction_app_api\ConstructionManagement.Infrastructure\obj\Debug\net9.0\ref\ConstructionManagement.Infrastructure.dll
