@@ -1,4 +1,0 @@
-2026-07-07 20:04:01.362 +05:30 [INF] Starting the application
-2026-07-07 20:04:02.641 +05:30 [INF] Application started successfully
-2026-07-07 20:04:02.979 +05:30 [WRN] Overriding address(es) 'http://0.0.0.0:5250'. Binding to endpoints defined via IConfiguration and/or UseKestrel() instead.
-2026-07-07 20:08:40.272 +05:30 [WRN] As of ""2026-07-07T14:38:39.8445903+00:00"", the heartbeat has been running for ""00:00:01.8292385"" which is longer than ""00:00:01"". This could be caused by thread pool starvation.

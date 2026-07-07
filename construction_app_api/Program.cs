@@ -21,10 +21,17 @@ try
     var builder = WebApplication.CreateBuilder(args);
 
     // Configure Kestrel to listen on all network interfaces
+    // In production (Render/Docker), ASPNETCORE_URLS is set in Dockerfile
+    // In development, use default ports for local testing
     builder.WebHost.ConfigureKestrel(options =>
     {
-        options.ListenAnyIP(5250); // HTTP on all interfaces
-        options.ListenAnyIP(7124, configure => configure.UseHttps()); // HTTPS on all interfaces
+        if (builder.Environment.IsDevelopment())
+        {
+            // Development: Use both HTTP and HTTPS
+            options.ListenAnyIP(5250); // HTTP on all interfaces
+            options.ListenAnyIP(7124, configure => configure.UseHttps()); // HTTPS on all interfaces
+        }
+        // Production: ASPNETCORE_URLS is set in Dockerfile (http://+:8080), no manual configuration needed
     });
 
     // Configure Serilog
@@ -176,32 +183,33 @@ try
     var app = builder.Build();
 
     // Configure the HTTP request pipeline
-    if (app.Environment.IsDevelopment())
+    // Enable Swagger in both Development and Production
+    app.UseSwagger();
+    app.UseSwaggerUI(c =>
     {
-        app.UseSwagger();
-        app.UseSwaggerUI(c =>
-        {
-            c.SwaggerEndpoint("/swagger/v1/swagger.json", "Construction Management API v1");
-            c.RoutePrefix = string.Empty; // Set Swagger UI at the app's root
-        });
-    }
+        c.SwaggerEndpoint("/swagger/v1/swagger.json", "Construction Management API v1");
+        c.RoutePrefix = string.Empty; // Set Swagger UI at the app's root
+    });
 
     app.UseMiddleware<GlobalExceptionHandler>();
 
-    // Only use HTTPS redirection in Production (not in Development for Flutter testing)
-    if (!app.Environment.IsDevelopment())
-    {
-        app.UseHttpsRedirection();
-    }
+    // HTTPS redirection is disabled for Render
+    // Render handles SSL at the load balancer level
+    // The app listens on HTTP internally on the PORT provided by Render
 
     app.UseCors("AllowAll");
 
     // Configure static files for serving uploaded images
+    // In Docker, these directories will be mounted as volumes
     var wwwrootPath = Path.Combine(builder.Environment.ContentRootPath, "wwwroot");
-    if (!Directory.Exists(wwwrootPath))
-    {
-        Directory.CreateDirectory(wwwrootPath);
-    }
+    var uploadsPath = Path.Combine(builder.Environment.ContentRootPath, "uploads");
+    var logsPath = Path.Combine(builder.Environment.ContentRootPath, "logs");
+
+    // Ensure directories exist
+    Directory.CreateDirectory(wwwrootPath);
+    Directory.CreateDirectory(uploadsPath);
+    Directory.CreateDirectory(logsPath);
+
     app.UseStaticFiles(new StaticFileOptions
     {
         FileProvider = new Microsoft.Extensions.FileProviders.PhysicalFileProvider(wwwrootPath),
@@ -212,13 +220,6 @@ try
     app.UseAuthorization();
 
     app.MapControllers();
-
-    // Ensure upload directory exists
-    var uploadPath = builder.Configuration["UploadPath"] ?? "uploads";
-    if (!Directory.Exists(uploadPath))
-    {
-        Directory.CreateDirectory(uploadPath);
-    }
 
     Log.Information("Application started successfully");
     app.Run();
